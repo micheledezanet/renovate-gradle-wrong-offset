@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "rebaseWhen": "conflicted",
+  "gitIgnoredAuthors": ["ignored-bot@example.com"],
+  "packageRules": [
+    {
+      "groupName": "Formatters",
+      "matchDepNames": ["io.nlopez.compose.rules:detekt", "dev.detekt:detekt-cli"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[versions]
+compose-rules = "0.6.10"
+detekt = "2.0.0-alpha.7"
+
+[libraries]
+detekt-compose = { module = "io.nlopez.compose.rules:detekt", version.ref = "compose-rules" }
+detekt-cli = { module = "dev.detekt:detekt-cli", version.ref = "detekt" }
