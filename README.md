@@ -1,6 +1,6 @@
 # Gradle: a grouped branch is rebuilt on every run when a version changes length
 
-This is a minimal reproduction for a [Renovate](https://github.com/renovatebot/renovate) bug. The link to the discussion follows.
+This is a minimal reproduction for a [Renovate](https://github.com/renovatebot/renovate) bug. Discussion: https://github.com/renovatebot/renovate/discussions/49155
 
 ## Current behavior
 
